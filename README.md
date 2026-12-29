@@ -21,27 +21,16 @@ lowkey just here to build cool stuff and get better at this.
 
 ---
 
-### ⚙️ tech i'm messing around with
 
-**languages**
+### ⚙️ the tools in my toolbox
 
-![C++](https://img.shields.io/badge/C++-17151D?style=for-the-badge&logo=cplusplus&logoColor=C5A9BA)
-![Python](https://img.shields.io/badge/Python-17151D?style=for-the-badge&logo=python&logoColor=C5A9BA)
-![JavaScript](https://img.shields.io/badge/JavaScript-17151D?style=for-the-badge&logo=javascript&logoColor=C5A9BA)
-![TypeScript](https://img.shields.io/badge/TypeScript-17151D?style=for-the-badge&logo=typescript&logoColor=C5A9BA)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,nodejs,nestjs,postgres,prisma,docker,git,github&theme=dark&perline=6" />
+</p>
 
-**backend & databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-17151D?style=for-the-badge&logo=nodedotjs&logoColor=C5A9BA)
-![NestJS](https://img.shields.io/badge/NestJS-17151D?style=for-the-badge&logo=nestjs&logoColor=C5A9BA)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17151D?style=for-the-badge&logo=postgresql&logoColor=C5A9BA)
-![Prisma](https://img.shields.io/badge/Prisma-17151D?style=for-the-badge&logo=prisma&logoColor=C5A9BA)
-
-**tools**
-
-![Git](https://img.shields.io/badge/Git-17151D?style=for-the-badge&logo=git&logoColor=C5A9BA)
-![GitHub](https://img.shields.io/badge/GitHub-17151D?style=for-the-badge&logo=github&logoColor=C5A9BA)
-![Docker](https://img.shields.io/badge/Docker-17151D?style=for-the-badge&logo=docker&logoColor=C5A9BA)
+<p align="left">
+  <sub>still adding tools to the collection. no tech hoarding allegations pls 💀</sub>
+</p>
 
 ---
 
