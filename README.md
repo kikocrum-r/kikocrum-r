@@ -55,11 +55,16 @@ lowkey just here to build cool stuff and get better at this.
 
 ---
 
-### 📊 github stats
+### 📊 the github lore
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kikocrum-r&show_icons=true&hide_border=true&bg_color=17151D&title_color=C5A9BA&icon_color=C5A9BA&text_color=E8DDE4)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kikocrum-r&show_icons=true&hide_border=true&bg_color=111018&title_color=C5A9BA&icon_color=C5A9BA&text_color=E8DDE4" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=kikocrum-r&hide_border=true&background=111018&ring=C5A9BA&fire=D8A9C8&currStreakLabel=C5A9BA&sideLabels=E8DDE4&currStreakNum=E8DDE4&sideNums=E8DDE4&dates=A995A5" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kikocrum-r&layout=compact&hide_border=true&bg_color=17151D&title_color=C5A9BA&text_color=E8DDE4)
+<p align="center">
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=kikocrum-r&bg_color=111018&color=E8DDE4&line=C5A9BA&point=D8A9C8&area=true&hide_border=true" />
+</p>
 
 ---
 
