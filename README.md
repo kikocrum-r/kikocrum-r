@@ -1,23 +1,20 @@
-# hey, i'm kavya. ✦
 
-### aka kiko on the internet.
+# hey, i'm kavya. ♡
 
-`cse undergraduate` · `backend enthusiast` · `ai-assisted builder`
+### kiko, if we're mutuals.
 
-> i build stuff. sometimes it works. sometimes it's character development. 💀
+coding stuff, breaking stuff, romanticizing the debugging process.
 
 ---
 
-### ₊˚⊹ a little about me
+### ₊˚⊹ currently:
 
-- 🎓 currently surviving my cse undergrad journey at srm ap
-- 💻 building projects with AI as my coding sidekick
-- ⚙️ exploring backend development, APIs & databases
-- 🔐 interested in cybersecurity and secure software
-- 🧠 learning DSA with C++ (the pointers are testing me fr)
-- 🚀 always down to experiment with new technologies
+- probably building something
+- making AI do the heavy lifting (with supervision 💀)
+- learning things i wasn't supposed to know yet
+- pretending the terminal errors don't hurt
 
-lowkey just here to build cool stuff and get better at this.
+no big lore. just vibes, code & questionable sleep schedules.
 
 ---
 
