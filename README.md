@@ -31,13 +31,15 @@ no big lore. just vibes, code & questionable sleep schedules.
 
 ---
 
-### 🚀 things i've been cooking
+### 🚀 stuff i've actually built
 
-| project | what's the vibe? |
-|---|---|
-| Smart Citizen Request System | Full-stack civic request management |
-| NeuroAR | AR-powered interactive learning |
-| GramVenture | Experimenting with AI-powered web experiences |
+**Smart Citizen Request System**
+
+a platform for reporting and managing civic issues. been working on the frontend, backend, APIs, authentication and database integration.
+
+`Next.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma`
+
+still cooking. more projects coming soon, trust. 💀
 
 ---
 
