@@ -79,4 +79,9 @@ lowkey just here to build cool stuff and get better at this.
 
 ---
 
+### 🐍 watch my contributions get eaten
+
+![contribution snake](https://raw.githubusercontent.com/kikocrum-r/kikocrum-r/output/github-contribution-grid-snake-dark.svg)
+
+
 *still learning. still building. still googling errors. we move.* 🖤
